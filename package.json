@@ -1,0 +1,12 @@
+{
+  "name": "node-student-app",
+  "version": "1.0.0",
+  "description": "Student Management App",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
